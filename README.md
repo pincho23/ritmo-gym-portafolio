@@ -17,7 +17,7 @@ Un registro de entrenamiento debe ser rápido en el gimnasio y útil después. L
 | Necesidad | Respuesta del producto |
 | :--- | :--- |
 | Registrar una sesión | Fecha, ejercicio, series, repeticiones, peso y notas. |
-| Encontrar ejercicios | Catálogo de 61 opciones. |
+| Encontrar ejercicios | Catálogo de 67 opciones. |
 | Entender la evolución | Panel con volumen por día, cargas máximas y contadores. |
 | Revisar el historial | Filtros por ejercicio y periodos de tiempo. |
 | Continuar sin conexión | Guardado local y sincronización al recuperar acceso. |
